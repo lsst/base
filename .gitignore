@@ -15,7 +15,6 @@ python/lsst/base/version.py
 doc/html
 doc/doxygen.conf
 doc/base.tag
-doc/base.inc
 tests/.tests
 tests/ptr
 tests/testModuleImporter1
